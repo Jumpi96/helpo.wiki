@@ -18,4 +18,4 @@ Anyone with a github login can edit and contribute to this wiki
 * Anyone is free to edit an existing page or create new ones, organized by topic
 
 ## Wiki template
-You can click on ***edit*** and use this Home wiki as a *Template*!!
+You can click on **edit** and use this Home wiki as a Template!!
