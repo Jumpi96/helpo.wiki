@@ -11,7 +11,7 @@ What makes the wiki useful for us?
 * The wiki holds information that changes more often (and easy-to-follow steps)
 
 ## Editing guidelines
-Team members: this wiki is open to **non-collaborators** (don't put sensitive information)
+Team members: this wiki is open to **non-collaborators** (don't put _sensitive _information).
 Anyone with a github login can edit and contribute to this wiki
 
 ### Editing pages
