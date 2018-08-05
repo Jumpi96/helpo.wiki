@@ -1,0 +1,15 @@
+To run Helpo first you have to do this steps:
+
++ Insert to the Database, in table users_imagen the value of the default user image, with the following query
+
+`INSERT INTO Users_Imagen VALUES (1, 'https://i.imgur.com/cXItNWF.png')`
+
++ Insert to the Database , in table users_appvalues the following values:
+
+| key              | value         |
+| ---------------- |:-------------:|
+| imgurLastRefresh | 0             |
+| imgurRefreshToken| REFRESH_TOKEN |
+| imgurAccessToken | ACCESS_TOKEN  |
+
+
