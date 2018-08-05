@@ -12,4 +12,6 @@ To run Helpo first you have to do this steps:
 | imgurRefreshToken| REFRESH_TOKEN |
 | imgurAccessToken | ACCESS_TOKEN  |
 
+(REFRESH_TOKEN and ACCESS_TOKEN should be the values that are in "credenciales" file)
+
 
