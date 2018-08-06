@@ -1,4 +1,4 @@
-# Welcome to the helpo wiki!
+# Welcome to the Helpo wiki!
 
 You can find pages in the area to the right
 
