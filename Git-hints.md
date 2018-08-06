@@ -38,6 +38,7 @@ git branch -d your_branch
 git revert commit_id
 # Compare modified file
 git diff your_file
-# For more info visit:
-https://gist.github.com/Chaser324/ce0505fbed06b947d962
 ```
+  - [How to revert](https://stackoverflow.com/questions/4114095/how-to-revert-a-git-repository-to-a-previous-commit)
+  - [Undoing a rebase](https://stackoverflow.com/questions/134882/undoing-a-git-rebase)
+  - [Fork & PR Workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
