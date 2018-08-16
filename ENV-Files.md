@@ -1,0 +1,35 @@
+# .env Files
+
+We are **NOT** putting sensitive information here
+
+Replace the _x_ with **you know what**
+
+## Web
+### Local or Docker
+`REACT_APP_API_URL=http://localhost:8000/`
+### Production
+`REACT_APP_API_URL=https://helpo.com.ar:8443/`
+## API
+### Local
+```
+DJANGO_SETTINGS=helpo.settings.local
+URL_CLIENT=http://localhost:3000
+ZOHO_ACCOUNT_ID=x
+ZOHO_AUTH_TOKEN=x
+```
+### Docker
+```
+DJANGO_SETTINGS=helpo.settings.docker
+URL_CLIENT=http://localhost:3000
+ZOHO_ACCOUNT_ID=x
+ZOHO_AUTH_TOKEN=x
+```
+### Production
+```
+DJANGO_SETTINGS=helpo.settings.production
+URL_CLIENT=https://www.helpo.com.ar
+SECRET_KEY=x
+ALLOWED_HOSTS=.helpo.com.ar
+ZOHO_ACCOUNT_ID=x
+ZOHO_AUTH_TOKEN=x
+```
