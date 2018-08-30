@@ -4,6 +4,7 @@
   - [Undoing a rebase](https://stackoverflow.com/questions/134882/undoing-a-git-rebase)
   - [Fork & PR Workflow](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
   - [Closing issues using keywords](https://help.github.com/articles/closing-issues-using-keywords/)
+  - For future projects: [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 ### Resolving conflicts
 Supongamos que necesito actualizar mi branch `US-nnn` con los últimos commits de `master`. Pasos:
 1. Pullear mi branch `US-nnn` y `master`:
