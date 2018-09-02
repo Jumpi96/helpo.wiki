@@ -5,6 +5,9 @@ From helpo-mobile:
 rm -rf node_modules/ && yarn cache clean && yarn install
 node_modules/react-native/scripts/ios-install-third-party.sh
 
+And then: yarn install
+
+
 * Print: Entry, ":CFBundleIdentifier", Does Not Exist
 
 If you run into this issue, it seems like the preferred workaround at this time is to do the following:
