@@ -16,6 +16,7 @@ DJANGO_SETTINGS=helpo.settings.local
 URL_CLIENT=http://localhost:3000
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
+ONESIGNAL_REST_API_KEY=x
 ```
 ### Docker
 ```
@@ -23,6 +24,7 @@ DJANGO_SETTINGS=helpo.settings.docker
 URL_CLIENT=http://localhost:3000
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
+ONESIGNAL_REST_API_KEY=x
 ```
 ### Production
 ```
@@ -32,4 +34,5 @@ SECRET_KEY=x
 ALLOWED_HOSTS=.helpo.com.ar
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
+ONESIGNAL_REST_API_KEY=x
 ```
