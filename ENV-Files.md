@@ -17,6 +17,8 @@ URL_CLIENT=http://localhost:3000
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
+IMGUR_CLIENT_ID={imgur: client-id}
+IMGUR_CLIENT_SECRET={imgur: client-secret}
 ```
 ### Docker
 ```
@@ -35,4 +37,6 @@ ALLOWED_HOSTS=.helpo.com.ar
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
+IMGUR_CLIENT_ID={imgurProd: client-id}
+IMGUR_CLIENT_SECRET={imgurProd: client-secret}
 ```
