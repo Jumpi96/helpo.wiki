@@ -12,14 +12,15 @@ yarn install
 
 * `Print: Entry, ":CFBundleIdentifier", Does Not Exist`
 
-If you run into this issue, it seems like the preferred workaround at this time is to do the following:
+  * If you run into this issue, it seems like the preferred workaround at this time is to do the following:
 `rm -rf ~/.rncache`
-Then run the run-ios command again, making sure it finishes:
+
+  * Then run the run-ios command again, making sure it finishes:
 `react-native run-ios`
 
 OR 
 
-In Xcode:
+  * In Xcode:
 1. Go to File -> Project settings 
 2. Click the Advanced button 
 3. Select "Custom" and select "Relative to Workspace" in the pull down 
