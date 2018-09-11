@@ -27,6 +27,8 @@ URL_CLIENT=http://localhost:3000
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
+IMGUR_CLIENT_ID={imgur: client-id}
+IMGUR_CLIENT_SECRET={imgur: client-secret}
 ```
 ### Production
 ```
