@@ -11,3 +11,11 @@ To run Helpo first you have to do this steps:
 
 (REFRESH_TOKEN and ACCESS_TOKEN should be the values that are in "credenciales" file)
 
+Now, you can also insert the values to users_appvalues through the Django Admin panel.
+
+For this first create a django superuser 
+´python manage.py createsuperuser´
+
+Then in your browser go to ´localhost:8000/admin´, log in with the user you created and you can find
+the users_appvalues table, where you can enter the values more easily.
+
