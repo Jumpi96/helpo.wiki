@@ -19,6 +19,8 @@ ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
 IMGUR_CLIENT_ID={imgur: client-id}
 IMGUR_CLIENT_SECRET={imgur: client-secret}
+IMGUR_REFRESH_TOKEN=x
+IMGUR_ACCESS_TOKEN=x
 ```
 ### Docker
 ```
@@ -29,6 +31,8 @@ ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
 IMGUR_CLIENT_ID={imgur: client-id}
 IMGUR_CLIENT_SECRET={imgur: client-secret}
+IMGUR_REFRESH_TOKEN=x
+IMGUR_ACCESS_TOKEN=x
 ```
 ### Production
 ```
@@ -41,4 +45,6 @@ ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
 IMGUR_CLIENT_ID={imgurProd: client-id}
 IMGUR_CLIENT_SECRET={imgurProd: client-secret}
+IMGUR_REFRESH_TOKEN=x
+IMGUR_ACCESS_TOKEN=x
 ```
