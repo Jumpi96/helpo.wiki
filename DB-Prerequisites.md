@@ -1,4 +1,4 @@
-_**This s#%@ is deprecated man!! Thanks Gon for your awesome [PR #204](https://github.com/Jumpi96/helpo/pull/204)**_
+_**This s#%@ is DEPRECATED man!! Thanks Gon for your awesome [PR #204](https://github.com/Jumpi96/helpo/pull/204)**_
 
 To run Helpo first you have to do this steps:
 ## Using PgAdmin to access PostgreSQL DB
