@@ -26,4 +26,4 @@ OR
 3. Select "Custom" and select "Relative to Workspace" in the pull down 
 4. Change "Build/Products" to "build/Build/Products" 5.click done, done
 
-
+Captura de pantalla 2018-09-21 a la(s) 12.54.49.png
