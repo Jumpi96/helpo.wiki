@@ -21,6 +21,7 @@ IMGUR_CLIENT_ID={imgur: client-id}
 IMGUR_CLIENT_SECRET={imgur: client-secret}
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
+DB_HOSTNAME=db
 ```
 ### Docker
 ```
@@ -33,6 +34,7 @@ IMGUR_CLIENT_ID={imgur: client-id}
 IMGUR_CLIENT_SECRET={imgur: client-secret}
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
+DB_HOSTNAME=db
 ```
 ### Production
 ```
@@ -47,4 +49,8 @@ IMGUR_CLIENT_ID={imgurProd: client-id}
 IMGUR_CLIENT_SECRET={imgurProd: client-secret}
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
+DB_HOSTNAME=x
+DB_NAME=x
+DB_USER=x
+DB_PASSWORD=x
 ```
