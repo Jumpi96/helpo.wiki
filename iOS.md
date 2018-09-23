@@ -1,6 +1,16 @@
 Here I will add some problems that I have building and running iOS app and how I solved them.
 
-* `'config.h' file not found`
+# First of all you have to open on Xcode helpoMobile.xcworkspace at /ios
+
+Ok, I think I have a temporary fix to get React Native to work with Xcode 10—change the shared project settings (or shared workspace settings if you're also using Cocoapods) to use the "Legacy Build System". File->Project/Workspace Settings->Build System: Legacy Build System.
+
+It's (not really) surprising that Facebook hasn't fixed this in the months that have passed since WWDC18. Good luck, everyone.
+
+EDIT: This issue didn’t always happen in Xcode on the Mac. It regularly failed when I pushed to a CI system like BuddyBuild.
+
+
+
+# * `'config.h' file not found`
 
 From helpo-mobile:
 ``` bash
