@@ -4,6 +4,13 @@ We are **NOT** putting sensitive information here
 
 Replace the _x_ with **you know what**
 
+## Mobile
+* Go to our "safe" folder and download `google-services.json`
+* Cd to (open a terminal) your downloads folder and run:
+```bash
+cp google-services.json <YOUR_HELPO_PATH!!!>/helpo/helpo-mobile/android/app/
+```
+* Please, don't push this file to our repo
 ## Web
 ### Local or Docker
 `REACT_APP_API_URL=http://localhost:8000/`
