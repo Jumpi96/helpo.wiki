@@ -1,6 +1,6 @@
 ## Building the app
 To build the app, we have to check first:
-* You have to have *my-release-key.keystore* file under *android/app* folder. This key is stored in our **Drive** in the same folder than *Credenciales*.
+* You have to have *`my-release-key.keystore`* file under *android/app* folder. This key is stored in our **Drive** in the same folder than *Credenciales*.
 
 After that, we have to make a change in *android/app/build.gradle*. Inside **defaultConfig tag** :
 - **versionCode:** it is an incremental number. You have to add 1 because if two .apk with the same code are uploaded to the PlayStore the second one is going to be rejected.
