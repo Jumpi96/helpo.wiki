@@ -21,6 +21,7 @@ cp google-services.json <YOUR_HELPO_PATH!!!>/helpo/helpo-mobile/android/app/
 ```
 DJANGO_SETTINGS=helpo.settings.local
 URL_CLIENT=http://localhost:3000
+SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
@@ -34,6 +35,7 @@ DB_HOSTNAME=db
 ```
 DJANGO_SETTINGS=helpo.settings.docker
 URL_CLIENT=http://localhost:3000
+SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
 ONESIGNAL_REST_API_KEY=x
