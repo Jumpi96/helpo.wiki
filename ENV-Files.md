@@ -30,6 +30,7 @@ IMGUR_CLIENT_SECRET={imgur: client-secret}
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
 DB_HOSTNAME=db
+ML_API=http://localhost:5000/
 ```
 ### Docker
 ```
@@ -44,6 +45,7 @@ IMGUR_CLIENT_SECRET={imgur: client-secret}
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
 DB_HOSTNAME=db
+ML_API=http://ml:5000/
 ```
 ### Production
 ```
@@ -64,6 +66,7 @@ DB_USER=x
 DB_PASSWORD=x
 AWS_ACCESS_KEY_ID=x
 AWS_SECRET_ACCESS_KEY=x
+ML_API=https://887xvtgfb9.execute-api.us-west-2.amazonaws.com/production/
 ```
 ### Production with local base
 ```
@@ -79,6 +82,21 @@ IMGUR_CLIENT_SECRET=x
 IMGUR_REFRESH_TOKEN=x
 IMGUR_ACCESS_TOKEN=x
 DB_HOSTNAME=db
+AWS_ACCESS_KEY_ID=x
+AWS_SECRET_ACCESS_KEY=x
+ML_API=https://887xvtgfb9.execute-api.us-west-2.amazonaws.com/production/
+```
+
+## ML
+### Local or Docker
+```
+AWS_ACCESS_KEY_ID=x
+AWS_SECRET_ACCESS_KEY=x
+ENV=DEV
+```
+
+### Production
+```
 AWS_ACCESS_KEY_ID=x
 AWS_SECRET_ACCESS_KEY=x
 ```
