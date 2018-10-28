@@ -66,7 +66,7 @@ DB_USER=x
 DB_PASSWORD=x
 AWS_ACCESS_KEY_ID=x
 AWS_SECRET_ACCESS_KEY=x
-ML_API=https://887xvtgfb9.execute-api.us-west-2.amazonaws.com/production/
+ML_API=http://ml:5000/
 ```
 ### Production with local base
 ```
@@ -84,7 +84,7 @@ IMGUR_ACCESS_TOKEN=x
 DB_HOSTNAME=db
 AWS_ACCESS_KEY_ID=x
 AWS_SECRET_ACCESS_KEY=x
-ML_API=https://887xvtgfb9.execute-api.us-west-2.amazonaws.com/production/
+ML_API=http://ml:5000/
 ```
 
 ## ML
