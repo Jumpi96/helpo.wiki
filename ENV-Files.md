@@ -19,7 +19,7 @@ cp google-services.json <YOUR_HELPO_PATH!!!>/helpo/helpo-mobile/android/app/
 ## API
 ### Local
 ```
-DJANGO_SETTINGS=helpo.settings.local
+DJANGO_SETTINGS_MODULE=helpo.settings.local
 URL_CLIENT=http://localhost:3000
 SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
@@ -33,7 +33,7 @@ DB_HOSTNAME=db
 ```
 ### Docker
 ```
-DJANGO_SETTINGS=helpo.settings.docker
+DJANGO_SETTINGS_MODULE=helpo.settings.docker
 URL_CLIENT=http://localhost:3000
 SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
@@ -47,7 +47,7 @@ DB_HOSTNAME=db
 ```
 ### Production
 ```
-DJANGO_SETTINGS=helpo.settings.production
+DJANGO_SETTINGS_MODULE=helpo.settings.production
 URL_CLIENT=https://www.helpo.com.ar
 SECRET_KEY=x
 ALLOWED_HOSTS=.helpo.com.ar
@@ -67,7 +67,7 @@ AWS_SECRET_ACCESS_KEY=x
 ```
 ### Production with local base
 ```
-DJANGO_SETTINGS=helpo.settings.production_local_base
+DJANGO_SETTINGS_MODULE=helpo.settings.production_local_base
 URL_CLIENT=https://www.helpo.com.ar
 SECRET_KEY=x
 ALLOWED_HOSTS=.helpo.com.ar
