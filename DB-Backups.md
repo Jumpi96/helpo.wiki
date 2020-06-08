@@ -17,3 +17,23 @@ sudo yum install -y https://download.postgresql.org/pub/repos/yum/10/redhat/rhel
 ### Issues:
 
 - Current base image incompatible with postgresql-client-10.
+
+## Restore DB
+
+1. Connect to your EC2 instance.
+
+2. Download the backup from S3: `aws s3 cp s3://helpo-backups-staging/202006080240.tar 202006080240.tar`
+
+3. Connect to PostgreSQL CLI: `psql --host=localhost --port=5432 --username=postgres`
+
+4. Check databases: `\l`
+
+5. Create new database: `CREATE DATABASE "restore-helpo";`
+
+6. Exit psql: `\q`
+
+7. Restore DB: `/usr/bin/pg_restore --host=localhost --port=5432 --username=postgres --dbname=restore-helpo --format=t 202006080240.tar`
+
+8. Connect again to psql and select database: `\c restore-helpo`
+
+9. Show tables: `\dt`
