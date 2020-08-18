@@ -13,14 +13,29 @@ cp google-services.json <YOUR_HELPO_PATH!!!>/helpo/helpo-mobile/android/app/
 * Please, don't push this file to our repo
 ## Web
 ### Local or Docker
-`REACT_APP_API_URL=http://localhost:8000/`
+```
+REACT_APP_API_URL=http://localhost:8000/
+REACT_APP_FACADE_URL=http://localhost:3000/
+```
 ### Production
-`REACT_APP_API_URL=https://helpo.com.ar:8443/`
+```
+REACT_APP_API_URL=https://helpo.com.ar:8443/
+REACT_APP_FACADE_URL=http://helpo.com.ar/
+```
+## Facade
+### Local or Docker
+```
+REACT_APP_URL=http://localhost:3001
+```
+### Production
+```
+REACT_APP_URL=http://helpo.com.ar/app
+```
 ## API
 ### Local
 ```
 DJANGO_SETTINGS_MODULE=helpo.settings.local
-URL_CLIENT=http://localhost:3000
+URL_CLIENT=http://localhost:3001
 SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
@@ -34,7 +49,7 @@ DB_HOSTNAME=db
 ### Docker
 ```
 DJANGO_SETTINGS_MODULE=helpo.settings.docker
-URL_CLIENT=http://localhost:3000
+URL_CLIENT=http://localhost:3001
 SECRET_KEY=x
 ZOHO_ACCOUNT_ID=x
 ZOHO_AUTH_TOKEN=x
