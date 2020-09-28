@@ -20,7 +20,7 @@ REACT_APP_FACADE_URL=http://localhost:3000/
 ### Production
 ```
 REACT_APP_API_URL=https://helpo.com.ar:8443/
-REACT_APP_FACADE_URL=http://helpo.com.ar/
+REACT_APP_FACADE_URL=https://helpo.com.ar/
 ```
 ## Facade
 ### Local or Docker
@@ -29,7 +29,7 @@ REACT_APP_URL=http://localhost:3001
 ```
 ### Production
 ```
-REACT_APP_URL=http://helpo.com.ar/app
+REACT_APP_URL=https://app.helpo.com.ar/
 ```
 ## API
 ### Local
