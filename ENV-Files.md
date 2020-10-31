@@ -89,7 +89,7 @@ DB_HOSTNAME=db
 ### Production
 ```
 DJANGO_SETTINGS_MODULE=helpo.settings.production
-URL_CLIENT=https://www.helpo.com.ar
+URL_CLIENT=https://app.helpo.com.ar
 SECRET_KEY=x
 ALLOWED_HOSTS=.helpo.com.ar
 ZOHO_ACCOUNT_ID=x
@@ -109,7 +109,7 @@ AWS_SECRET_ACCESS_KEY=x
 ### Production with local base
 ```
 DJANGO_SETTINGS_MODULE=helpo.settings.production_local_base
-URL_CLIENT=https://www.helpo.com.ar
+URL_CLIENT=https://app.helpo.com.ar
 SECRET_KEY=x
 ALLOWED_HOSTS=.helpo.com.ar
 ZOHO_ACCOUNT_ID=x
